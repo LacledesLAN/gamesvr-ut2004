@@ -19,4 +19,4 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
           repository: lacledeslan/gamesvr-ut2004
           short-description: "Unreal Tournament 2004 Dedicated Server in Docker"
-          readme-filepath: ./readme.md
+          readme-filepath: ./README.md
